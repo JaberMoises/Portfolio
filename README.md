@@ -34,7 +34,9 @@ Python, Pandas, NumPy, Matplotlib, SciPy, EDA, Hypothesis Testing
 **Key Insights:**  
 - Identified the most profitable plan based on revenue stability  
 - Detected high variability in user consumption patterns  
-- Validated statistically significant differences between plans  
+- Validated statistically significant differences between plans
+
+**Link:** https://github.com/JaberMoises/TripleTen-Projects/tree/main/Sprint5_Project 
 
 
 <p align="center">
@@ -56,6 +58,7 @@ Python, Pandas, Matplotlib, SciPy, EDA, Data Visualization
 - Found correlation patterns between critic scores and sales  
 - Defined regional market differences  
 
+**Link:** 
 
 <p align="center">
   <img src="./Sprint6_Presentation.png" alt="Project Presentation" width="900"/>
@@ -76,6 +79,7 @@ Python, Pandas, Plotly, SciPy, SQL, EDA, Hypothesis Testing
 - Demonstrated impact of weather conditions on trip duration  
 - Provided insights for operational planning  
 
+**Link:** https://github.com/JaberMoises/TripleTen-Projects/blob/main/Sprint8_Project/Sprint8_Project_Chicago_Taxi_Demand_%26_Rain_Impact_Analysis.ipynb
 
 <p align="center">
   <img src="./Sprint8_Presentation.png" alt="Project Presentation" width="900"/>
