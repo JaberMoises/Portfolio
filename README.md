@@ -23,6 +23,32 @@ I am particularly interested in leveraging data to generate actionable insights,
 
 ---
 
+
+### 🚚 Supply Chain Performance Analytics
+
+**Description:**  
+Developed an end-to-end data analytics and machine learning project to analyze supply chain operations, evaluate delivery performance, and identify factors associated with late deliveries.
+
+**Tools & Technologies:**  
+Databricks, PySpark, Apache Spark, Delta Lake, Python, SQL, Spark MLlib, Logistic Regression, Medallion Architecture
+
+**Key Insights:**  
+- Processed 180,519 order-item records using a Bronze, Silver, and Gold data architecture
+- Identified significant differences in late delivery rates across shipping modes, with First Class reaching a 100% late delivery rate
+- Analyzed delivery performance across geographic markets and product categories
+- Developed a Logistic Regression model achieving a ROC-AUC of 0.7423 on the validation dataset
+- Evaluated precision, recall, and classification thresholds to understand model performance and operational trade-offs
+
+📊[**Link Project**](https://github.com/JaberMoises/Supply-Chain-Performance-Analytics)
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/JaberMoises/Supply-Chain-Performance-Analytics/main/images/delivery_performance.png" alt="Supply Chain Delivery Performance Analysis" width="900"/>
+</p>
+
+---
+
+
+
 ### 📈 Megaline Plan Profitability Analysis
 
 **Description:**  
